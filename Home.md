@@ -1,3 +1,3 @@
 This wiki talk about dev environnement.
 
-Go to [link docker page](docker)
+Go to [link docker page](Docker)
