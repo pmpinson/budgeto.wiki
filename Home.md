@@ -9,7 +9,7 @@ the project is divided in 2 parts :
 # environnement config
 
 run mongo container for test
-`sudo docker run -d -p 9100:27017 --name mongo-srv-budgeto-test mongo`
+`sudo docker run -d -p 9100:27017 --name budgeto-mongo-test mongo`
 
 you can connect to it with
-`sudo docker run -it --rm --name mongo-budgeto-test --link mongo-srv-budgeto-test:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'`
+`sudo docker run -it --rm --link budgeto-mongo-test:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'`
