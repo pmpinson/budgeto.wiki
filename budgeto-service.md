@@ -1,30 +1,30 @@
 # environnement prerequisite 
 
-java 8
-maven 3.2.X
-mongo serveur
+* java 8
+* maven 3.2.X
+* mongo serveur
 
-
-project configuration
+# project configuration
 
 for now it's embedded in code but a new external config file will be provided
 
-mongo section
+## mongo section
 
-mongo.srv.host : ip or name of host
-mongo.srv.port : port of host
-mongo.db.name : name of db to use
-mongo.db.user : user
-mongo.db.password : login
-build info
+* **mongo.srv.host** : ip or name of host
+* **mongo.srv.port** : port of host
+* **mongo.db.name** : name of db to use
+* **mongo.db.user** : user
+* **mongo.db.password** : login
 
-maven command
+#build info
+
+## maven command
 
 use default maven lifecycle integration test map to verify
 
-sh utils
+## sh utils
 
-run simply the api on a tomcat : use start-server.sh
-run in debug mode available : use start-server-dev.sh
-launch simple site generation with coverage : use coverage.sh
-launch all site with packaging : allsite.sh
+* run simply the api on a tomcat : use start-server.sh
+* run in debug mode available : use start-server-dev.sh
+* launch simple site generation with coverage : use coverage.sh
+* launch all site with packaging : allsite.sh
